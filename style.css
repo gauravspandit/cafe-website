@@ -1,0 +1,180 @@
+
+/* Global Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    color: #3e2723;
+}
+
+/* Navigation Bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 8%;
+    background: #3e2723;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* Home Section */
+
+header {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #3e2723, #a56a43);
+    color: white;
+}
+
+header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.btn, button {
+    display: inline-block;
+    background: #a05a2c;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover, button:hover {
+    background: #6d391b;
+}
+
+/* Menu Section */
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Menu Cards */
+
+.card {
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000012;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.emoji {
+    font-size: 65px;
+}
+
+/* Order Section */
+
+.order {
+    max-width: 450px;
+    margin: 40px auto 0;
+    padding: 25px;
+    background: #ead8c5;
+    border-radius: 15px;
+}
+
+#orderList {
+    list-style: none;
+    padding: 0;
+}
+
+#orderList li {
+    padding: 10px;
+    margin-bottom: 5px;
+    background: #fff8ef;
+    border-radius: 5px;
+}
+
+/* Footer */
+
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Tablet Responsive Design */
+
+@media (max-width: 768px) {
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 70px 20px;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        padding-bottom: 10px;
+    }
+}
